@@ -1,0 +1,16 @@
+[project]
+name = "pehredar"
+version = "0.1.0"
+description = "Prompt-injection guard and code firewall for bank chatbots that read Roman Urdu"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["fastapi>=0.110", "uvicorn>=0.27", "pydantic>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx"]
+
+[tool.setuptools.packages.find]
+include = ["pehredar*"]
+
+[tool.setuptools.package-data]
+pehredar = ["static/*.html"]

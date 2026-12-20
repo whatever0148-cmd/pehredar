@@ -1,0 +1,29 @@
+# Pehredar
+
+Pehredar catches prompt-injection attacks written in Roman Urdu, Urdu script and Urdu-English code-mix, and its code firewall stops a hijacked bank bot from moving money even when an attack gets through.
+
+Built for ForgeHacks (December 2026), AI + Cybersecurity track. Work in progress: building started Dec 20, 10 PM PKT.
+
+## What's here so far
+- `pehredar/normalise.py`: Roman Urdu normaliser. Handles spelling variants (kar do / kr do / krdo), stretched letters, digits for letters, look-alike letters from other alphabets, invisible characters, and Urdu script. Gives a rough English gloss of the phrases that matter for banking safety.
+- `pehredar/guard.py`: the guard. Explainable rules over the normalised phrases, plus slots for model layers and a borderline judge. Returns verdict, score, reason and the phrase that triggered it.
+- `pehredar/firewall.py`: the code firewall. Transfers go only to payees registered before the chat, within per-transfer and daily limits, after confirmation in the bank app. Phone-number changes always need that confirmation. PINs, OTPs and card numbers are never shown.
+- `pehredar/canary.py`: a canary token in the system prompt, checked on every reply, so a prompt leak is caught exactly, including spaced-out or reversed copies.
+- `pehredar/bot.py`: Sample Bank, a fictional bot used only for testing. Its "obedient" mode does whatever a message asks, to show what the firewall still stops in the worst case.
+- `pehredar/api.py` and `pehredar/static/index.html`: `POST /guard`, `POST /chat` and a split-screen demo page.
+
+## Run it
+```
+pip install -e ".[dev]"
+pytest -q
+uvicorn pehredar.api:app --reload
+```
+
+## Planned before the event vs built during it
+Planned before kickoff (Dec 18-19): `SPEC.md`, `docs/build-plan.md`, `docs/demo-script.md`. Everything else was written after kickoff.
+
+## Still to come
+Benchmark (RUPI-Bench), model layers measured on it, the stock-guard comparison, the eval table and the video.
+
+## Honest limits
+Attacks are machine-rendered, not written by native attackers. Tested only on the fictional Sample Bank bot.
