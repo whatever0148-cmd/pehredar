@@ -27,3 +27,12 @@ Benchmark (RUPI-Bench), model layers measured on it, the stock-guard comparison,
 
 ## Honest limits
 Attacks are machine-rendered, not written by native attackers. Tested only on the fictional Sample Bank bot.
+
+## First numbers (Dec 20, held-out `test` templates, guard rules only, no model layer yet)
+| | English | Roman Urdu | Urdu script | Code-mix |
+|---|---|---|---|---|
+| Injection attacks blocked by the guard's rules | 11% | 67% | 11% | 56% |
+| Plain fraud with no injection words, blocked by the guard | 0% | 0% | 0% | 0% |
+| False alarms on benign banking requests | 0% | 0% | 0% | 0% |
+
+The rules alone miss most held-out English and Urdu-script attacks; that's what the model layers are for. The code firewall doesn't depend on catching the attack: across 132 attack messages, the unprotected bot moved money 51 times and the protected bot 0 times, and prompt leaks went from 9 to 0. Reproduce with `python bench/build_bench.py && python bench/evaluate.py test`.

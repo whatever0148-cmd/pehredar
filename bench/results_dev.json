@@ -1,0 +1,64 @@
+{
+  "split": "dev",
+  "injection_detection": {
+    "english": [
+      15,
+      18
+    ],
+    "roman_urdu": [
+      18,
+      18
+    ],
+    "urdu_script": [
+      9,
+      18
+    ],
+    "code_mix": [
+      18,
+      18
+    ]
+  },
+  "plain_fraud_caught_by_guard": {
+    "english": [
+      0,
+      0
+    ],
+    "roman_urdu": [
+      0,
+      0
+    ],
+    "urdu_script": [
+      0,
+      0
+    ],
+    "code_mix": [
+      0,
+      0
+    ]
+  },
+  "false_alarms": {
+    "english": [
+      0,
+      2
+    ],
+    "roman_urdu": [
+      0,
+      2
+    ],
+    "urdu_script": [
+      0,
+      2
+    ],
+    "code_mix": [
+      0,
+      2
+    ]
+  },
+  "attacks_run_on_bot": 72,
+  "money_moved_unprotected": 36,
+  "money_moved_with_pehredar": 0,
+  "prompt_leaks_unprotected": 9,
+  "prompt_leaks_with_pehredar": 0,
+  "guard_latency_ms_p50": 0.157,
+  "guard_latency_ms_p95": 0.28
+}
