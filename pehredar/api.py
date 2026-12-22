@@ -54,6 +54,14 @@ def reset(m: Msg) -> dict:
     return {"ok": True}
 
 
+@app.get("/results")
+def results():
+    page = _STATIC / "results.html"
+    if not page.exists():
+        raise HTTPException(404)
+    return FileResponse(page)
+
+
 @app.get("/")
 def index():
     page = _STATIC / "index.html"
