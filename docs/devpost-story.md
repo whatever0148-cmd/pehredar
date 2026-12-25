@@ -1,5 +1,7 @@
 # Pehredar: Devpost story (ForgeHacks, AI + Cybersecurity)
 
+This version is ready to submit as it stands. If the Kaggle run happens, add one line under Results with the stock guard's numbers and drop it from What's next.
+
 **Tagline:** A guard for bank chatbots that understands how Pakistan types, and code that stops the money even when an attack gets through.
 
 ## Inspiration
@@ -29,7 +31,6 @@ The idea fits in one line: let the model talk, and let code decide whether money
 - The guard's rules alone blocked 67% of Roman Urdu attacks and 56% of code-mix ones, but only 11% of held-out English and Urdu-script attacks. That's why the firewall doesn't depend on the guard catching anything.
 - The guard runs in well under a millisecond on a CPU.
 
-STOCK-GUARD ROW: [filled after the Kaggle run: DeBERTa prompt-injection v2 and Qwen3Guard on the same test set]
 
 ## Challenges
 Roman Urdu has no standard spelling, so a word list alone falls apart fast. I fold every word to a spelling-insensitive key, so the guard and the message meet in the middle. Urdu script needed its own matching, because unvowelled Urdu doesn't transliterate cleanly.
@@ -40,7 +41,7 @@ The harder lesson was about honesty in testing: the guard's rules looked great o
 A guard is a probability. A transfer is a fact. Defence for a bank bot has to put the money decision in code, where no message can talk its way past it.
 
 ## What's next
-Model layers measured on the full benchmark, public attack sets rendered into Roman Urdu, and the 20,000-comment UCI Roman Urdu set for false alarms.
+Scoring the same test set with a stock English guard (DeBERTa prompt-injection v2) and Qwen3Guard, from the script already in `bench/kaggle_models.py`; model layers measured on the full benchmark; public attack sets rendered into Roman Urdu, and the 20,000-comment UCI Roman Urdu set for false alarms.
 
 ## Honest limits
 The attacks were written by me, not by real attackers, and I've only tested the fictional Sample Bank bot.
