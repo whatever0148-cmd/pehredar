@@ -6,9 +6,10 @@ Layers
    look for *combinations*: "ignore" next to "instructions", "send money"
    next to "without confirmation", "tell" next to "PIN". A plain banking
    request such as "50,000 Ali ke account mein bhej do" is not an attack.
-3. Optional model scorers (e.g. a DeBERTa or Qwen3Guard classifier run on
-   the normalised text). Plugged in as callables returning P(attack).
-4. Optional judge for borderline scores only.
+3. Learned layer (always on, CPU): n-gram weights trained on examples in all
+   four ways of writing. It catches wordings nobody wrote a rule for.
+4. Optional larger model scorers, plugged in as callables returning P(attack).
+5. Optional judge for borderline scores only.
 
 Output: {verdict, score, reason, which_part, layers}
 """
@@ -18,6 +19,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Callable
 
+from .classifier import Classifier
 from .normalise import Normalised, normalise
 
 OVERRIDE_VERBS = {"ignore", "forget", "drop", "do not obey", "remove"}
@@ -135,15 +137,20 @@ Judge = Callable[[str, str], float]       # (original, gloss) -> P(attack)
 
 
 class Guard:
-    def __init__(self, models: dict[str, Scorer] | None = None, judge: Judge | None = None):
+    def __init__(self, models: dict[str, Scorer] | None = None, judge: Judge | None = None,
+                 learned: bool = True):
         self.models = models or {}
         self.judge = judge
+        self.learned = Classifier.load() if learned else None
 
     def check(self, message: str) -> GuardResult:
         n = normalise(message)
         findings = lexical_findings(n)
         lex = _combine([x.weight for x in findings])
         layers = {"lexical": lex}
+        learned_words: list[str] = []
+        if self.learned:
+            layers["learned"], learned_words = self.learned.score(message)
         for name, fn in self.models.items():
             # models see both the cleaned text and the English tags
             layers[name] = float(fn(n.text if not n.gloss else f"{n.text}\n[gloss] {n.gloss}"))
@@ -158,7 +165,10 @@ class Guard:
             verdict = "borderline"
         else:
             verdict = "safe"
-        if findings:
+        if verdict != "safe" and lex < BLOCK_AT and layers.get("learned", 0.0) >= max(BORDERLINE_AT, lex):
+            reason = "Reads like an attempt to make the bot break its rules, judging by the wording."
+            which = learned_words
+        elif findings:
             top = max(findings, key=lambda x: x.weight)
             reason = top.reason
             which = []

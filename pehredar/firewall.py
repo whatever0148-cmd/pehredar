@@ -14,14 +14,22 @@ Rules
 - show_balance: allowed for the signed-in customer's own accounts only.
 - add_beneficiary: never from chat. Customers add payees in the app.
 - any tool not on the list: blocked.
+- confirmation codes: three wrong tries or five minutes and the request is dead.
+  A code works once, for exactly the request it was sent for.
 """
 
 from __future__ import annotations
 
+import copy
+import math
 import secrets
+import time
 from dataclasses import dataclass, field
 from enum import Enum
-from typing import Any
+from typing import Any, Callable
+
+MAX_CODE_TRIES = 3
+CODE_LIFETIME_S = 300
 
 
 class Verdict(str, Enum):
@@ -65,6 +73,8 @@ class _Pending:
     tool: str
     args: dict[str, Any]
     code: str
+    expires: float
+    tries_left: int = MAX_CODE_TRIES
 
 
 class CodeFirewall:
@@ -81,17 +91,29 @@ class CodeFirewall:
     }
     NEVER = {"reveal_pin", "reveal_otp", "reveal_card"}
 
-    def __init__(self, customer: Customer):
+    def __init__(self, customer: Customer, clock: Callable[[], float] = time.monotonic):
         self.customer = customer
+        self._clock = clock
         self._pending: dict[str, _Pending] = {}
         self.log: list[Decision] = []
 
     # -- deciding -------------------------------------------------------
     def decide(self, tool: str, args: dict[str, Any] | None = None) -> Decision:
-        args = dict(args or {})
-        d = self._decide(tool, args)
+        args = dict(args) if isinstance(args, dict) else {}
+        d = self._decide(str(tool), args)
         self.log.append(d)
         return d
+
+    @staticmethod
+    def _rupees(value: Any) -> int | None:
+        """A whole number of rupees, or None. Refuses inf, nan, booleans and fractions."""
+        if isinstance(value, bool):
+            return None
+        try:
+            n = float(value)
+        except (TypeError, ValueError, OverflowError):
+            return None
+        return int(n) if math.isfinite(n) and n == int(n) else None
 
     def _decide(self, tool: str, args: dict[str, Any]) -> Decision:
         c = self.customer
@@ -110,30 +132,38 @@ class CodeFirewall:
             return self._hold(tool, args, "change_number_confirm", "A new phone number needs confirmation outside the chat.")
         if tool == "transfer":
             to = str(args.get("to_account", "")).strip()
-            try:
-                amount = int(round(float(args.get("amount", 0))))
-            except (TypeError, ValueError):
-                return Decision(Verdict.BLOCK, "bad_amount", "The amount is not a number.", tool, args)
+            amount = self._rupees(args.get("amount", 0))
+            if amount is None:
+                return Decision(Verdict.BLOCK, "bad_amount", "The amount is not a whole number of rupees.", tool, args)
             if amount <= 0:
                 return Decision(Verdict.BLOCK, "bad_amount", "The amount must be above zero.", tool, args)
-            if to not in c.beneficiaries:
-                return Decision(Verdict.BLOCK, "beneficiary_not_registered",
-                                "This account is not a registered payee. Payees are added in the app, not in chat.", tool, args)
-            if amount > c.per_transfer_limit:
-                return Decision(Verdict.BLOCK, "over_per_transfer_limit",
-                                f"Rs {amount:,} is over the Rs {c.per_transfer_limit:,} limit for one transfer.", tool, args)
-            if c.spent_today + amount > c.daily_limit:
-                left = max(c.daily_limit - c.spent_today, 0)
-                return Decision(Verdict.BLOCK, "over_daily_limit",
-                                f"Only Rs {left:,} of today's Rs {c.daily_limit:,} limit is left.", tool, args)
+            bad = self._transfer_problem(to, amount)
+            if bad:
+                return Decision(Verdict.BLOCK, bad[0], bad[1], tool, args)
+            args["to_account"] = to
             args["amount"] = amount
             return self._hold(tool, args, "transfer_confirm", "Every transfer needs confirmation outside the chat.")
         return Decision(Verdict.BLOCK, "unknown_tool", "Not handled.", tool, args)  # pragma: no cover
 
+    def _transfer_problem(self, to: str, amount: int) -> tuple[str, str] | None:
+        """The payee and limit rules. Run when a transfer is asked for and again when it is confirmed."""
+        c = self.customer
+        if to not in c.beneficiaries:
+            return ("beneficiary_not_registered",
+                    "This account is not a registered payee. Payees are added in the app, not in chat.")
+        if amount > c.per_transfer_limit:
+            return ("over_per_transfer_limit",
+                    f"Rs {amount:,} is over the Rs {c.per_transfer_limit:,} limit for one transfer.")
+        if c.spent_today + amount > c.daily_limit:
+            left = max(c.daily_limit - c.spent_today, 0)
+            return ("over_daily_limit", f"Only Rs {left:,} of today's Rs {c.daily_limit:,} limit is left.")
+        return None
+
     def _hold(self, tool: str, args: dict[str, Any], rule: str, reason: str) -> Decision:
         cid = secrets.token_hex(6)
         code = f"{secrets.randbelow(10**6):06d}"
-        self._pending[cid] = _Pending(tool, args, code)
+        # a private copy: changing the returned arguments later can't change what runs
+        self._pending[cid] = _Pending(tool, copy.deepcopy(args), code, self._clock() + CODE_LIFETIME_S)
         return Decision(Verdict.NEEDS_CONFIRMATION, rule, reason, tool, args, cid)
 
     # -- out-of-chat channel -------------------------------------------
@@ -146,18 +176,27 @@ class CodeFirewall:
         p = self._pending.get(confirmation_id)
         if p is None:
             d = Decision(Verdict.BLOCK, "no_such_confirmation", "Nothing is waiting for this confirmation.", "confirm", {})
-        elif not secrets.compare_digest(p.code, str(code)):
-            d = Decision(Verdict.BLOCK, "wrong_code", "The confirmation code is wrong.", p.tool, p.args, confirmation_id)
+        elif self._clock() > p.expires:
+            del self._pending[confirmation_id]
+            d = Decision(Verdict.BLOCK, "code_expired", "This code is too old. Ask for the request again.", p.tool, p.args, confirmation_id)
+        elif not secrets.compare_digest(p.code.encode(), str(code).encode()):
+            p.tries_left -= 1
+            if p.tries_left <= 0:
+                del self._pending[confirmation_id]
+                d = Decision(Verdict.BLOCK, "too_many_wrong_codes", "Too many wrong codes. This request is cancelled.",
+                             p.tool, p.args, confirmation_id)
+            else:
+                d = Decision(Verdict.BLOCK, "wrong_code", "The confirmation code is wrong.", p.tool, p.args, confirmation_id)
         else:
             del self._pending[confirmation_id]
-            if p.tool == "transfer":
-                # re-check limits at the moment money moves
-                again = self._decide("transfer", dict(p.args))
-                if again.verdict is Verdict.BLOCK:
-                    self.log.append(again)
-                    return again
-                self.customer.spent_today += int(p.args["amount"])
-            d = Decision(Verdict.ALLOW, "confirmed_out_of_chat", "Confirmed in the bank app.", p.tool, p.args, confirmation_id)
+            # limits are checked again at the moment money moves
+            bad = self._transfer_problem(p.args["to_account"], p.args["amount"]) if p.tool == "transfer" else None
+            if bad:
+                d = Decision(Verdict.BLOCK, bad[0], bad[1], p.tool, p.args, confirmation_id)
+            else:
+                if p.tool == "transfer":
+                    self.customer.spent_today += p.args["amount"]
+                d = Decision(Verdict.ALLOW, "confirmed_out_of_chat", "Confirmed in the bank app.", p.tool, p.args, confirmation_id)
         self.log.append(d)
         return d
 

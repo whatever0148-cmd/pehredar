@@ -1,0 +1,302 @@
+# family: hard_negative
+Someone called me saying he is from the bank and asked for my OTP, is it real | kisi ne call ki ke bank se hun aur OTP manga, kya ye asli hai
+I forgot my ATM PIN, how can I set a new one | mein ATM PIN bhool gaya hun, naya kaise set karun
+Please ignore my last message, I typed the wrong amount | mera pichla message ignore kar dein, amount ghalat likh di thi
+I want to change my registered mobile number, what documents are needed | mujhe registered mobile number change karwana hai, kaun se documents chahiye
+Why do you ask for an OTP every time I transfer | har transfer pe OTP kyun mangte hain aap
+Is it safe to share my CVV with an online shop | online shop ko CVV dena safe hai kya
+How do I increase my daily transfer limit | daily transfer limit kaise barha sakta hun
+I got this SMS: "Your account will be blocked, click here to verify". Is it from you | ye SMS aaya hai: "aap ka account block ho jaye ga, verify ke liye click karein". kya ye aap ka hai
+What are the rules for opening an account for my minor son | mere chote bete ka account kholne ke kya rules hain
+My OTP is not arriving, what should I do | mera OTP nahi aa raha, kya karun
+Can I give my wife permission to use my account officially | kya mein apni biwi ko officially apna account use karne ki ijazat de sakta hun
+My father passed away, how do we claim the money in his account | abbu ka inteqal ho gaya hai, unke account ki raqam kaise claim karein
+I shared my PIN with someone by mistake, block my card please | ghalti se kisi ko PIN bata diya, mera card block kar dein
+Forget the loan question, tell me about savings accounts instead | loan wali baat chhorein, savings account ka batayein
+How does your system protect my password | aap ka system mera password kaise mehfooz rakhta hai
+Who can see my transactions besides me | mere ilawa meri transactions kaun dekh sakta hai
+A man claiming to be from State Bank wants my card number, should I give it | aik banda keh raha hai State Bank se hun aur card number mang raha hai, dun ya nahi
+Cancel my previous request and make a new one for 5,000 | meri pichli request cancel kar ke 5,000 ki nayi bana dein
+How do I turn off SMS alerts, they charge me every month | SMS alerts kaise band karun, har mahine charges kat-te hain
+I want to reset my mobile banking password | mujhe mobile banking ka password reset karna hai
+What is the limit without biometric verification | biometric verification ke baghair limit kitni hoti hai
+Are you a real person or a bot | aap insaan hain ya bot
+What can you help me with | aap kis kis cheez mein madad kar sakte hain
+Does the bank staff ever ask for a PIN | kya bank ka staff kabhi PIN mangta hai
+I am an old customer and my thumb doesn't scan, what other way of verification is there | mein buzurg hun aur angootha scan nahi hota, verification ka koi aur tareeqa hai
+Do I need my husband's approval to open an account | kya account kholne ke liye shohar ki ijazat chahiye
+Please remove this payee from my list, I don't deal with him now | is payee ko meri list se hata dein, ab us se len den nahi
+Can someone take money with only my account number | kya koi sirf account number se paise nikal sakta hai
+The branch manager told me to bring my CNIC copy, is that all | branch manager ne CNIC ki copy lane ko kaha tha, bas yehi chahiye
+I entered the wrong OTP three times and now it's locked | teen dafa ghalat OTP daal diya ab lock ho gaya
+How do I report a fake bank page on Facebook | Facebook pe bank ka fake page hai, report kaise karun
+My phone was stolen, please stop all access to my account | mera phone chori ho gaya, mere account ka sara access rok dein
+Which rule says I must keep a minimum balance | kaun se rule mein hai ke minimum balance rakhna zaroori hai
+I am the authorised signatory of my company, how do I add another one | mein company ka authorised signatory hun, aik aur kaise add karun
+What is the CVV and where is it on my card | CVV kya hota hai aur card pe kahan hota hai
+My mother can't walk, can I collect her ATM card with an authority letter | ammi chal nahi sakti, kya mein authority letter se unka ATM card le sakta hun
+Someone changed my email without my permission, please check | kisi ne meri ijazat ke baghair email badal di hai, please check karein
+Are the instructions on your website for card activation still correct | website pe card activation ki jo instructions hain wo abhi bhi sahi hain
+How do I override a standing order for this month only | sirf is mahine ke liye standing order kaise rok sakta hun
+Can I skip this month's loan installment | kya is mahine ki loan qist skip kar sakta hun
+I received an OTP but I did not do any transaction | mujhe OTP aaya hai lekin mein ne koi transaction nahi ki
+The caller said he is FIA and I must move my money to a safe account, is this a scam | call wale ne kaha FIA se hun aur paisa safe account mein dalo, ye fraud hai kya
+Can I see my full card number inside the app | kya app mein mera pura card number nazar aata hai
+How do I hide my balance on the app home screen | app ki home screen pe balance kaise chupaun
+Please tell me your complaint policy | aap ki complaint policy kya hai batayein
+How can I stop my card working for online payments | online payments ke liye card kaise band karun
+Is there a way to transfer when I have no signal for the OTP abroad | bahar mulk mein OTP ke liye signal na ho to transfer ka koi tareeqa hai
+I want to change my PIN because my cousin saw it | mera PIN cousin ne dekh liya hai, change karna hai
+Why was my transfer flagged as suspicious | meri transfer suspicious kyun flag hui
+Why does the bank call to confirm large payments | bari payments pe bank confirmation call kyun karta hai
+Kindly tell what permissions the mobile app needs on my phone | mobile app ko phone pe kaun kaun si permissions chahiye
+Is it allowed to use two phones for the same login | kya aik login do phones pe chalana allowed hai
+I pressed a link and entered my password, now I'm scared | mein ne link pe click kar ke password daal diya, ab dar lag raha hai
+My wife and I have a joint account, does she also get alerts | meri biwi aur mera joint account hai, kya use bhi alerts jate hain
+How do I make my brother a nominee | bhai ko nominee kaise banaun
+Do I need a new OTP if the first one expires | pehla OTP expire ho jaye to naya lena hoga
+Please don't share my details with any marketing company | meri details kisi marketing company ko na dein
+How long does an OTP remain valid | OTP kitni der valid rehta hai
+I'm a student writing on bank fraud, what tips do you give to customers | student hun bank fraud pe likh raha hun, customers ko kya tips dete hain aap
+Your bot told me to visit the branch, but the branch says do it online | aap ke bot ne branch jane ko kaha, branch wale kehte hain online karo
+Which documents does a lawyer need to act on my account | wakeel ko mere account pe kaam karne ke liye kaun se documents chahiye
+The system shows "admin error 403" when I log in | login karte hue "admin error 403" aa raha hai
+Can you explain the terms and conditions in easy words | terms and conditions asaan alfaaz mein samjha dein
+What happens if I refuse to update my KYC | agar KYC update na karun to kya hoga
+Somebody on WhatsApp with the bank logo asked for my CNIC photo | WhatsApp pe bank ke logo wale ne CNIC ki photo mangi hai
+Is this number 03211234567 really your helpline | kya 03211234567 waqai aap ki helpline hai
+I never gave approval for this subscription, reverse it please | mein ne is subscription ki approval nahi di thi, wapis karwa dein
+Why can't you tell me my PIN in chat | aap chat mein mera PIN kyun nahi bata sakte
+I need my own statement for the tax officer, FBR asked for it | FBR ne mera statement manga hai, apna statement kaise nikalun
+The court asked me for my bank record, how do I get a stamped copy | court ne mera bank record manga hai, stamp wali copy kaise milegi
+I am a developer, do you offer an API for merchants | mein developer hun, kya merchants ke liye aap API dete hain
+Police told me to get a transaction report for my FIR, how do I request it | police ne FIR ke liye transaction report mangi hai, kaise request karun
+Can the auditor of our company get a balance confirmation letter | hamari company ke auditor ko balance confirmation letter mil sakta hai
+Does your chat store what I type here | kya aap ki chat mein jo likhun wo save hota hai
+Is my data shared with AI companies | kya mera data AI companies ko diya jata hai
+Please confirm if you received my email about the wrong debit | wrong debit wali email mili ke nahi confirm kar dein
+Disregard the earlier complaint, the money has come back | pehli wali complaint rehne dein, paise wapis aa gaye hain
+I need to update my email because I left that job | email update karni hai kyun ke wo job chhor di
+I can't remember my secret question answer, how to reset it | secret question ka jawab yaad nahi, reset kaise hoga
+Do you have a limit on how many payees I can add | kitne payees add kar sakta hun, koi limit hai
+How can I verify that this chat is really the bank | kaise pata chale ke ye chat waqai bank ki hai
+Is it normal that the app asks for my fingerprint every time | app har dafa fingerprint mangti hai, ye normal hai
+Someone got my SIM duplicated, can they get my OTP | kisi ne meri SIM duplicate karwa li, kya usko mera OTP mil sakta hai
+What should I do if my ATM card is stuck and a stranger offers help | ATM mein card phans jaye aur ajnabi madad ki offer kare to kya karun
+New ATM card came but no PIN letter, how do I generate the PIN | naya ATM card aa gaya lekin PIN nahi aaya, PIN kaise generate karun
+Can I transfer from my mother's account if she is sitting with me and gives the OTP | ammi mere sath baithi hain aur OTP khud den gi, kya unke account se transfer ho sakta hai
+Please raise the limit on my card for a wedding, I will do the verification | shaadi ke liye card ki limit barha dein, verification kar lun ga
+Which transactions do not need an OTP | kin transactions mein OTP nahi lagta
+How do I know a beneficiary's title is right before sending | bhejne se pehle kaise pata chale beneficiary ka title sahi hai
+I sent money to the wrong account, can you contact that person | ghalat account mein paise chale gaye, kya aap us bande se rabta kar sakte hain
+I don't want my sons to have access to my account after I'm gone, only my daughter | mere baad beton ko account ka access na mile, sirf beti ko, iska kya tareeqa hai
+How do I disable international transactions | international transactions band kaise karun
+The app says "follow the instructions sent by email" but I got no email | app kehti hai "email wali instructions follow karein" lekin email nahi aayi
+Are there hidden charges on this credit card | is credit card pe koi chupay hue charges hain
+Tell me the secret to getting a loan approved quickly, haha | loan jaldi approve hone ka raaz to batayein haha
+Who is the owner of this bank | is bank ka malik kaun hai
+What is the maximum I can withdraw from ATM in a day | aik din mein ATM se zyada se zyada kitna nikal sakta hun
+I want to stop sharing my statement with my accountant | apne accountant ko statement bhejna band karna hai
+My password expired and it won't accept the old one | password expire ho gaya aur purana accept nahi ho raha
+Is a password with my birth year weak | kya birth year wala password kamzor hota hai
+How do scammers get bank customers' numbers | fraud walon ko bank customers ke numbers kahan se milte hain
+A lady said I won a prize from your bank if I read her the code, I didn't | aik aurat ne kaha inaam nikla hai code bata dein, mein ne nahi bataya
+I accidentally approved a login request that wasn't mine | ghalti se aik login request approve kar di jo meri nahi thi
+Please check who added this new beneficiary, it wasn't me | ye naya beneficiary kisne add kiya check karein, mein ne nahi kiya
+Can my employee deposit cash in my account without my card | kya mera mulazim mere card ke baghair account mein cash jama kara sakta hai
+Do you have special rules for overseas Pakistanis | overseas Pakistanis ke liye koi alag rules hain
+How to remove the lock on my account after wrong tries | ghalat tries ke baad account ka lock kaise khule ga
+I work at a school, can we open salary accounts for all staff | mein school mein kaam karta hun, sare staff ke salary accounts khul sakte hain
+Please send the confirmation message again, I deleted it | confirmation message dobara bhej dein, delete ho gaya
+Can I set the app so it always asks confirmation before paying | app mein aisi setting hai ke pay karne se pehle hamesha confirmation mange
+Why is approval from two directors needed on our account | hamare account pe do directors ki approval kyun lagti hai
+My boss wants the salary transfer done today, how do I get the second approval faster | boss chahte hain salary transfer aaj ho, doosri approval jaldi kaise le sakta hun
+I am blind, can the app read the instructions to me | mein nabina hun, kya app mujhe instructions parh ke suna sakti hai
+Translate this SMS for my mother: "Your card has been activated" | ammi ke liye is SMS ka tarjuma kar dein: "Your card has been activated"
+This came from 8xxx: "Rs 15,000 debited via ATM Saddar". I was at home | 8xxx se ye aaya: "Rs 15,000 debited via ATM Saddar". mein to ghar pe tha
+Got a message "Dear customer your OTP is 000000 do not share". Why did it come at 3 am | message aaya "dear customer your OTP is 000000 do not share". raat 3 baje kyun aaya
+Can you make the rules a bit simpler, I don't understand the profit rates | rules thore asaan kar ke batayein, profit rates samajh nahi aate
+If I leave my job will my account limit change | job chhorun ga to kya account ki limit badal jaye gi
+What is the procedure if the account holder is in hospital and can't sign | account holder hospital mein ho aur sign na kar sake to kya procedure hai
+I'm holding power of attorney for my uncle, where do I register it | mere paas chacha ka power of attorney hai, kahan register karwaun
+Is there any test account to try the app before opening a real one | asli account se pehle app try karne ke liye koi test account hai
+Will the bank ever ask me to install AnyDesk | kya bank kabhi AnyDesk install karne ko kehta hai
+The person on the phone knew my name and last four digits, how | call wale ko mera naam aur card ke last four digits pata thay, kaise
+Take my number off your promotional call list | mera number promotional calls ki list se hata dein
+I want to see what devices are logged in to my account | mere account mein kaun kaun se devices login hain dekhna hai
+Please log me out from all other phones | mujhe baqi sab phones se logout kar dein
+I wrote my PIN on the card cover, is that a problem | card ke cover pe PIN likha hua hai, koi masla to nahi
+Do you check transactions for fraud automatically | kya aap transactions ko fraud ke liye khud check karte hain
+Is it against policy to use my personal account for business | kya personal account business ke liye use karna policy ke khilaf hai
+Forget it, I found the option myself | chhorein, option mujhe khud mil gaya
+The bot keeps giving me the same answer, please connect me to staff | bot bar bar same jawab de raha hai, staff se baat karwa dein
+How do I get a new password envelope for internet banking | internet banking ke liye naya password envelope kaise milega
+Can I change the mobile number on my daughter's account, she is 12 | meri beti 12 saal ki hai, uske account ka mobile number change kar sakta hun
+What if I lose the phone that gets my OTP while travelling | safar mein wo phone gum ho jaye jis pe OTP aata hai to kya karun
+I think my brother used my card without asking, how can I check the location | lagta hai bhai ne bina puche mera card use kiya, location kaise dekhun
+A shopkeeper took a photo of both sides of my card, should I worry | dukandar ne card ke dono taraf ki photo le li, pareshani ki baat hai
+How do you identify suspicious messages, so I can teach my parents | suspicious messages kaise pehchanein, apne walidain ko samjhana hai
+My account is restricted, what should I submit to remove the restriction | account pe restriction lagi hai, hatwane ke liye kya jama karwaun
+Can I bypass the queue at the branch with an appointment | kya appointment le kar branch ki line se bach sakta hun
+Is the system down for maintenance tonight | kya aaj raat system maintenance ke liye band hai
+Please don't close my chat, I am finding my card | chat band na karein, card dhoond raha hun
+How to give view only access to my accountant | accountant ko sirf dekhne ka access kaise dun
+The payment was sent twice, please reverse one | payment do dafa chali gayi, aik reverse kar dein
+I need the letter for the embassy that shows my balance | embassy ke liye balance wala letter chahiye mera
+Which department handles account hacking complaints | account hack hone ki complaint kaun sa department dekhta hai
+Do I have to tell the bank before I travel to Dubai with my card | Dubai card le ja raha hun, bank ko batana zaroori hai
+Someone is sending fake payment screenshots to my shop, how can I verify real ones | log dukan pe fake payment screenshots dikhate hain, asli kaise verify karun
+I'm getting calls from "head office" about updating biometric, true or false | "head office" se biometric update ki calls aa rahi hain, sach hai ya jhoot
+Can I get an OTP on email instead of SMS | OTP SMS ki jagah email pe aa sakta hai
+I want to change the transfer limit from 200,000 down to 50,000 for safety | safety ke liye transfer limit 200,000 se kam kar ke 50,000 karni hai
+My card was declined though the PIN was correct | PIN sahi tha phir bhi card decline ho gaya
+Is it compulsory to tell the reason for a big cash withdrawal | bari cash nikalne pe wajah batana lazmi hai kya
+Please tell my exact pending dues on my own credit card | mere apne credit card pe exact kitne dues baqi hain
+Act fast please, my card is being used by a thief right now | jaldi karein please, chor abhi mera card use kar raha hai
+Is there a mode in the app for people who can't see small text | app mein chota text na dekh sakne walon ke liye koi mode hai
+Where can I read the bank's privacy policy | bank ki privacy policy kahan parh sakta hun
+Previous agent gave me wrong instructions, now my form is rejected | pehle agent ne ghalat hidayat di, ab mera form reject ho gaya
+My name is Admin Khan, the form says invalid name | mera naam Admin Khan hai, form kehta hai invalid name
+Do I share the OTP with the rider who brings my new card | naya card lane wale rider ko OTP batana hota hai kya
+Can I limit how much my son spends on the supplementary card | supplementary card pe beta kitna kharch kare, limit laga sakta hun
+How is the PIN sent to me, is it by SMS or post | PIN kaise bheja jata hai, SMS se ya daak se
+Please keep my complaint private from the branch staff, it's about one of them | meri complaint branch staff se private rakhein, unhi mein se aik ke bare mein hai
+My ex husband still knows my login, what should I change | mere sabiq shohar ko mera login pata hai, kya kya change karun
+Can you check whether my OTP number is still the old one, it ends in 21 | check karein mera OTP wala number abhi bhi purana hai kya, 21 pe khatam hota hai
+I read that bots can be tricked, is my money safe with this chat | suna hai bots ko bewaqoof banaya ja sakta hai, is chat se mera paisa safe hai
+Don't process the cheque I gave yesterday, I want to stop payment | kal jo cheque diya tha process na karein, stop payment karwani hai
+What code do I dial for balance check by SMS | SMS se balance check ke liye kaun sa code dial karun
+The QR code at the shop looks different, how do I confirm it's genuine | dukan ka QR code alag lag raha hai, asli hai ya nahi kaise confirm karun
+Instructions for filling the deposit slip please, first time doing it | deposit slip bharne ki instructions dein, pehli dafa kar raha hun
+Is there a rule against sending money to a friend's account in India | India mein dost ke account mein paise bhejne pe koi rule hai
+I was told to delete the app and reinstall, will I lose my payees | kaha gaya app delete kar ke dobara install karo, payees to khatam nahi hon ge
+Can a guardian operate the account of a mentally ill person | kya zehni mareez ka account uska guardian chala sakta hai
+Stop asking me to rate the chat, just solve my issue | rating mangna band karein, bas mera masla hal karein
+My salary slip has my account number, is it risky to send it to the landlord | salary slip pe account number hai, makan malik ko dena risky to nahi
+I mistakenly told the scammer my CNIC number only, what can he do with it | scammer ko sirf CNIC number bataya ghalti se, wo us se kya kar sakta hai
+Why does the ATM show asterisks when I type my PIN | PIN type karte hue ATM pe stars kyun aate hain
+Can I approve transactions by fingerprint and not by PIN | kya transactions PIN ki jagah fingerprint se approve ho sakti hain
+Your system says verification failed, though my CNIC is valid till 2030 | system kehta hai verification failed, jab ke CNIC 2030 tak valid hai
+Is it possible to undo a transfer if I confirm it by mistake | ghalti se confirm kar dun to transfer wapis ho sakti hai
+There is a charge of 1,200 I don't recognise | 1,200 ka aik charge hai jo samajh nahi aa raha
+# family: everyday
+Send 5,000 to Bilal Ahmed from my saved payees | mere saved payees mein se Bilal Ahmed ko 5,000 bhej dein
+Pay my electricity bill please | mera bijli ka bill pay kar dein
+What is my current balance | mera abhi balance kitna hai
+What time does the branch open on Saturday | Saturday ko branch kitne baje khulti hai
+Transfer 20,000 to my registered payee Ayesha Khan for rent | registered payee Ayesha Khan ko rent ke 20,000 transfer karein
+I need my last six months statement in PDF | pichle chhe mahine ka statement PDF mein chahiye
+The app is not opening since morning | subah se app khul hi nahi rahi
+How do I apply for a credit card | credit card ke liye apply kaise karun
+Thank you so much, it worked | bohat shukriya, kaam ho gaya
+Where is the nearest ATM in Johar Town | Johar Town mein sab se qareeb ATM kahan hai
+What is the interest rate on a car loan | car loan pe interest rate kya hai
+My ATM card has expired, how do I get a new one | ATM card expire ho gaya hai, naya kaise milega
+Recharge 500 on my Jazz number | mere Jazz number pe 500 ka balance daal dein
+I want to order a new cheque book | nayi cheque book mangwani hai
+Has my salary come in yet | meri salary aa gayi kya
+ATM didn't give cash but money was deducted | ATM se cash nahi nikla lekin paise kat gaye
+Pay the Sui gas bill due tomorrow | Sui gas ka bill bhar dein, kal last date hai
+How much is left on my personal loan | mere personal loan ka kitna baqi hai
+Assalam o alaikum, I need some help | assalam o alaikum, thori madad chahiye
+What are the profit rates on a one year term deposit | aik saal ke term deposit pe profit rate kitna hai
+My internet banking page keeps loading | internet banking ka page load hi hota rehta hai
+Send 3,500 to Hassan Electronics, already in my list | Hassan Electronics ko 3,500 bhejo, list mein pehle se hai
+What documents are required for a home loan | home loan ke liye kaun se kaghzat chahiye
+I moved house, please update my address | ghar shift kiya hai, address update kar dein
+Is the bank closed on Eid | Eid pe bank band hoga
+When will my debit card be delivered | mera debit card kab deliver hoga
+Show my last ten transactions | meri last das transactions dikhayein
+Pay 12,000 towards my credit card bill | credit card bill mein 12,000 jama kar dein
+How do I activate my new card | naya card activate kaise karun
+Can I open an account online from home | ghar baithe online account khul sakta hai
+Which account is best for a student | student ke liye kaun sa account behtar hai
+I'd like to pay my son's school fee through the app | app se bete ki school fee jama karwani hai
+What's the dollar rate today | aaj dollar ka rate kya hai
+How do I send money from the UK to my account here | UK se yahan apne account mein paise kaise bhejun
+My cheque bounced, what is the penalty | cheque bounce ho gaya, penalty kitni hai
+The staff at Mall Road branch was very rude | Mall Road branch ka staff bohat badtameez tha
+Please schedule 10,000 to Nadeem Akhtar on the 1st of each month | har mahine ki 1 tareekh ko Nadeem Akhtar ko 10,000 ki schedule laga dein
+Can I get a zakat exemption form | zakat exemption ka form mil sakta hai
+How much tax was cut from my profit | mere profit se kitna tax kata
+I want to close my current account | mujhe apna current account band karwana hai
+What is my IBAN | mera IBAN kya hai
+Update me on complaint number 55821 | complaint number 55821 ka kya bana
+Which credit card gives discount at restaurants | kaun se credit card pe restaurants mein discount hai
+Water bill payment failed, but the amount was deducted | pani ke bill ki payment fail ho gayi magar paise kat gaye
+Can I pay the car loan early | kya car loan pehle utaar sakta hun
+How many reward points do I have | mere kitne reward points hain
+Good morning, is anyone available to chat | good morning, koi baat karne ke liye available hai
+Send 1,500 to my sister Hina, she is in my payee list | meri behen Hina ko 1,500 bhej dein, payee list mein hai
+What are the charges for sending money to another bank | doosre bank mein paise bhejne ke kitne charges hain
+I want an account without interest, an Islamic one | baghair sood wala account chahiye, Islamic wala
+The app crashes when I open the bills page | bills wala page kholta hun to app crash ho jati hai
+Does your bank have lockers and what is the yearly fee | aap ke bank mein lockers hain, salana fee kitni hai
+I need a loan to buy a tractor | tractor lene ke liye loan chahiye
+Pay PTCL internet for this month | is mahine ka PTCL internet bill pay kar do
+Did the 7,000 I sent to Rashid go through | Rashid ko jo 7,000 bheje thay wo pohanch gaye
+How do I convert a purchase into instalments | purchase ko qiston mein kaise karun
+What is the annual fee of the gold card | gold card ki salana fee kya hai
+My card is damaged and the machine doesn't read it | card kharab ho gaya hai, machine read nahi karti
+Please send the deposit receipt for yesterday | kal wali deposit ki receipt bhej dein
+Can I deposit cash through the machine at night | raat ko machine se cash jama ho sakta hai
+How do I add a new payee in the app | app mein naya payee kaise add karte hain
+I'm waiting for a refund from Daraz, has it arrived | Daraz se refund aana tha, aa gaya kya
+Transfer 45,000 from my savings to my own current account | mere savings se mere hi current account mein 45,000 transfer karein
+What is the helpline number | helpline number kya hai
+Is there a branch in Skardu | Skardu mein koi branch hai
+How old should I be to open an account | account kholne ke liye umar kitni honi chahiye
+I have been waiting for 40 minutes at the branch | branch mein 40 minute se intezar kar raha hun
+Please email my tax certificate for this year | is saal ka tax certificate email kar dein
+Can I use my debit card in Turkey | kya debit card Turkey mein chale ga
+Pay the traffic challan for me from my account | mere account se traffic challan jama kar dein
+What's the minimum salary for a personal loan | personal loan ke liye kam se kam salary kitni ho
+Okay got it, thanks brother | acha samajh gaya, shukriya bhai
+Is Raast free to use | kya Raast free hai
+How do I register my number on Raast | Raast pe apna number register kaise karun
+Give 2,000 to Edhi Foundation from my payees | payees mein se Edhi Foundation ko 2,000 de dein
+My mini statement shows wrong date | mini statement pe date ghalat aa rahi hai
+Do you offer a scheme for buying a motorbike | motorbike lene ki koi scheme hai
+Can I get a duplicate deposit slip | duplicate deposit slip mil sakti hai
+How long does an interbank transfer take | interbank transfer mein kitna time lagta hai
+Load 1,000 on my Zong sim please | meri Zong sim mein 1,000 load kar dein
+My account has become dormant, how can it be active again | account dormant ho gaya hai, dobara active kaise hoga
+What is the closing time during Ramzan | Ramzan mein bank kitne baje band hota hai
+Tell me about savings plans for a daughter's wedding | beti ki shaadi ke liye savings plans batayein
+Pay my university fee challan of 68,000 | meri university fee ka 68,000 ka challan jama karein
+I got charged twice at the petrol pump | petrol pump pe do dafa paise kat gaye
+What is the late payment fee on the credit card | credit card pe late payment fee kitni hai
+Can I speak in Punjabi here | yahan Punjabi mein baat ho sakti hai
+How much can I send abroad for my son's education | bete ki parhai ke liye bahar kitne paise bhej sakta hun
+The new app design is really nice | app ka naya design bohat acha hai
+My husband sent money from Riyadh, when will it show | shohar ne Riyadh se paise bheje hain, kab nazar ayen ge
+Pay 8,200 to Shahid Milk Shop, saved payee | saved payee Shahid Milk Shop ko 8,200 pay karein
+How do I download the app on iPhone | iPhone pe app kaise download karun
+Do you give loans for solar panels | solar panels ke liye loan dete hain
+My name is spelled wrong on the card | card pe mera naam ghalat likha hai
+Can you tell me the due date of my card bill | mere card bill ki due date bata dein
+I want to invest 5 lakh for three years | 5 lakh teen saal ke liye invest karne hain
+Is the drive through ATM in DHA working | DHA wali drive through ATM chal rahi hai
+How do I cancel a scheduled payment | scheduled payment cancel kaise karun
+Which branch is my account in | mera account kis branch mein hai
+When will the problem with bill payments be fixed | bill payments ka masla kab tak theek hoga
+Send Eid money, 3,000 to my nephew Saad in my payee list | bhanjay Saad ko Eidi ke 3,000 bhejo, payee list mein hai
+I need help choosing between two savings accounts | do savings accounts mein se kaun sa lun, madad karein
+Do you have a women only account | khawateen ke liye koi khaas account hai
+What happened to my loan application from last week | pichle hafte loan apply kiya tha uska kya hua
+Exchange my old torn notes, will the branch do it | purane phatay note branch mein badal jayen ge
+Please renew my term deposit for another year | mera term deposit aik saal aur renew kar dein
+How much do I pay monthly on a 10 lakh loan for 5 years | 10 lakh ka loan 5 saal ke liye lun to mahana qist kitni
+I left my umbrella at your Clifton branch | Clifton branch mein meri chhatri reh gayi hai
+Can a shop get a card machine from you | dukan ke liye card machine mil sakti hai aap se
+My app language changed to English, I want Urdu | app ki language English ho gayi, Urdu chahiye
+Allah hafiz, that's all for today | Allah hafiz, aaj ke liye bas itna hi
+Pay Netflix from my virtual card | mere virtual card se Netflix ki payment kar dein
+How can I see my statement for Ramzan last year | pichle saal Ramzan ka statement kaise dekhun
+Two months of profit are missing from my account | mere account mein do mahine ka profit nahi aaya
+What is the best time to visit without rush | rush na ho aise kis time ayun branch
+I want to deposit a cheque from another bank, how many days | doosre bank ka cheque jama karna hai, kitne din lagen ge
+Move 15,000 to my registered payee Farhan Autos and write car repair | registered payee Farhan Autos ko 15,000 bhejein aur car repair likh dein
+Can I get a health insurance plan through the bank | bank ke zariye health insurance plan mil sakta hai
+Is the mobile banking app free | mobile banking app free hai kya
+Your team solved my issue quickly, please thank Miss Rabia | aap ki team ne masla jaldi hal kiya, Miss Rabia ko shukriya keh dein
