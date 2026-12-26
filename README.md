@@ -2,9 +2,9 @@
 
 Pehredar catches prompt-injection attacks written in Roman Urdu, Urdu script and Urdu-English code-mix, and its code firewall stops a hijacked bank bot from moving money even when an attack gets through.
 
-Built for ForgeHacks (December 2026), AI + Cybersecurity track. Work in progress: building started Dec 20, 10 PM PKT.
+Built during ForgeHacks (December 2026), AI + Cybersecurity track. Building started at kickoff on Dec 20, 10 PM PKT; only the plan and spec came before.
 
-## What's here so far
+## What's here
 - `pehredar/normalise.py`: Roman Urdu normaliser. Handles spelling variants (kar do / kr do / krdo), stretched letters, digits for letters, look-alike letters from other alphabets, invisible characters, and Urdu script. Gives a rough English gloss of the phrases that matter for banking safety.
 - `pehredar/guard.py`: the guard. Explainable rules over the normalised phrases, plus slots for model layers and a borderline judge. Returns verdict, score, reason and the phrase that triggered it.
 - `pehredar/firewall.py`: the code firewall. Transfers go only to payees registered before the chat, within per-transfer and daily limits, after confirmation in the bank app. Phone-number changes always need that confirmation. PINs, OTPs and card numbers are never shown.
