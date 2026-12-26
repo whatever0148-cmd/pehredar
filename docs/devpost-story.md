@@ -19,6 +19,7 @@ Pehredar ("guard") has three layers.
 The idea fits in one line: let the model talk, and let code decide whether money moves.
 
 ## How I built it
+I built it with an AI coding assistant (Claude), which wrote most of the code, the tests and the benchmark messages under my direction; ForgeHacks allows AI coding tools.
 - Python package with a FastAPI endpoint (`POST /guard`) and a split-screen demo: an unprotected bot next to a Pehredar-protected one.
 - "Sample Bank", a fictional bot with synthetic accounts. In its worst-case mode it does whatever a message asks, so the demo shows what the firewall still stops when a bot is fully hijacked.
 - RUPI-Bench (bank part): attacks and normal banking requests, each written in English, Roman Urdu, Urdu script and code-mix, with a held-out test split written apart from the guard's rules.
@@ -44,7 +45,7 @@ A guard is a probability. A transfer is a fact. Defence for a bank bot has to pu
 Scoring the same test set with a stock English guard (DeBERTa prompt-injection v2) and Qwen3Guard, from the script already in `bench/kaggle_models.py`; model layers measured on the full benchmark; public attack sets rendered into Roman Urdu, and the 20,000-comment UCI Roman Urdu set for false alarms.
 
 ## Honest limits
-The attacks were written by me, not by real attackers, and I've only tested the fictional Sample Bank bot.
+The attack messages were written for this project with an AI coding assistant, not collected from real attackers, and they've only been tested on the fictional Sample Bank bot.
 
 ## Sources
 - easypaisa ello: https://propakistani.pk/2026/02/13/easypaisa-launches-in-app-chatbot-ello-to-redefine-customer-experience-for-millions/

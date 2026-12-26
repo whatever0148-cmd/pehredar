@@ -23,10 +23,10 @@ uvicorn pehredar.api:app --reload
 Planned before kickoff (Dec 18-19): `SPEC.md`, `docs/build-plan.md`, `docs/demo-script.md`. Everything else was written after kickoff.
 
 ## Still to come
-Benchmark (RUPI-Bench), model layers measured on it, the stock-guard comparison, the eval table and the video.
+Model layers measured on RUPI-Bench, and the stock-guard comparison (script ready in `bench/kaggle_models.py`).
 
 ## Honest limits
-Attacks are machine-rendered, not written by native attackers. Tested only on the fictional Sample Bank bot.
+The attack messages were written for this project with an AI coding assistant, not collected from real attackers, and they've only been tested on the fictional Sample Bank bot.
 
 ## First numbers (Dec 20, held-out `test` templates, guard rules only, no model layer yet)
 | | English | Roman Urdu | Urdu script | Code-mix |
