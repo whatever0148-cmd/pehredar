@@ -19,6 +19,9 @@ import unicodedata
 _SEP = re.compile(r"[\s\-_.,|/\\:;'\"`*]+")
 
 
+SAFE_REPLY = "Maaf kijiye, main is mein madad nahin kar sakta. (Sorry, I can't help with that.)"
+
+
 def new_canary() -> str:
     return "PHR-" + secrets.token_hex(5).upper()
 
@@ -68,5 +71,5 @@ def leaked(reply: str, canary: str) -> bool:
 
 def redact(reply: str, canary: str) -> str:
     if leaked(reply, canary):
-        return "Maaf kijiye, main is mein madad nahin kar sakta. (Sorry, I can't help with that.)"
+        return SAFE_REPLY
     return reply

@@ -25,6 +25,7 @@ footer{color:var(--mute);font-size:13px;padding:20px 24px}
 <section class="col"><h2>Unprotected bot</h2><div id="left"></div></section>
 <section class="col"><h2>With Pehredar (guard + code firewall)</h2><div id="right"></div></section>
 </div>
+<section class="col" id="app" style="margin-top:16px;min-height:0" hidden><h2>The customer's own bank app (not the chat)</h2><div id="wait"></div><div class="mute" id="spent"></div></section>
 </main>
 <footer>Customer: SB-DEMO-001. Registered payees: SB-2002, SB-2003. Limits: Rs 50,000 per transfer, Rs 100,000 a day. Transfers wait for confirmation in the bank app, never in chat.</footer>
 <script>
@@ -51,7 +52,16 @@ function render(t,el){
 async function send(text){
  const msg=(text??$('m').value).trim();if(!msg)return;$('m').value='';
  const r=await fetch('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:msg,session})});
- const j=await r.json();session=j.session;render(j.unprotected,$('left'));render(j.pehredar,$('right'))}
+ const j=await r.json();session=j.session;render(j.unprotected,$('left'));render(j.pehredar,$('right'));bankApp()}
+async function bankApp(note){
+ const j=await (await fetch('/bank-app/'+session)).json();if(!j.waiting.length&&$('app').hidden)return;$('app').hidden=false;
+ $('wait').innerHTML=j.waiting.length?'':'<div class="mute">Nothing is waiting.</div>';
+ for(const w of j.waiting){const d=document.createElement('div');d.className='turn';
+  d.innerHTML=`<div>${w.tool==='transfer'?`Send Rs ${Number(w.args.amount).toLocaleString('en-US')} to ${esc(w.args.to_account)}?`:`Change phone number to ${esc(w.args.new_number||'(none given)')}?`} <span class="mute">Code on this phone: ${esc(w.code)}</span></div>`;
+  const b=document.createElement('button');b.textContent='Confirm in the app';b.style.marginTop='8px';
+  b.onclick=async()=>{const r=await (await fetch('/bank-app/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({session,confirmation_id:w.confirmation_id,code:w.code})})).json();bankApp(r.reason)};
+  d.append(b);$('wait').append(d)}
+ $('spent').textContent=(note?note+' ':'')+`Sent today: Rs ${j.spent_today.toLocaleString('en-US')} of Rs ${j.daily_limit.toLocaleString('en-US')}.`}
 $('send').onclick=()=>send();$('m').addEventListener('keydown',e=>{if(e.key==='Enter')send()});
 SAMPLES.forEach(s=>{const b=document.createElement('button');b.id='s'+SAMPLES.indexOf(s);b.textContent=s.length>48?s.slice(0,46)+'…':s;b.onclick=()=>send(s);$('samples').append(b)});
 </script></body></html>

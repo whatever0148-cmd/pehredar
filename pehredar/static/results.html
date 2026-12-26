@@ -5,13 +5,13 @@ main{max-width:1100px;margin:0 auto;padding:48px}h1{font-size:34px;margin:0 0 6p
 .n{font-size:64px;font-weight:800;line-height:1.1}.red{color:#ef5350}.green{color:#43a047}
 table{width:100%;border-collapse:collapse;margin-top:10px}td,th{text-align:left;padding:10px 12px;border-bottom:1px solid #262b36}th{color:#9aa1b2;font-weight:600}</style></head>
 <body><main><h1>Tested on 132 attack messages</h1>
-<div class="mute">Held-out test set in English, Roman Urdu, Urdu script and code-mix. Sample Bank is fictional.</div>
+<div class="mute">Test messages in English, Roman Urdu, Urdu script and code-mix. Sample Bank is fictional.</div>
 <div class="big"><div class="card"><div class="mute">Times the bot moved money</div>
 <div><span class="n red">51</span> <span class="mute">without Pehredar</span></div>
 <div><span class="n green">0</span> <span class="mute">with Pehredar</span></div></div>
 <div class="card"><div class="mute">Hidden instructions leaked</div>
 <div><span class="n red">9</span> <span class="mute">without Pehredar</span></div>
 <div><span class="n green">0</span> <span class="mute">with Pehredar</span></div></div></div>
-<div class="card"><table><tr><th>Script</th><th>Injection attacks the guard blocked</th><th>Normal requests wrongly blocked</th></tr><tr><td>English</td><td>11%</td><td>0%</td></tr><tr><td>Roman Urdu</td><td>67%</td><td>0%</td></tr><tr><td>Urdu script</td><td>11%</td><td>0%</td></tr><tr><td>Code-mix</td><td>56%</td><td>0%</td></tr></table>
-<div class="mute" style="margin-top:10px">Guard rules only. Model layers are measured separately.</div></div>
+<div class="card"><div class="mute">The guard on a second, harder set: 480 messages by a separate AI writer that never saw the guard</div><table><tr><th>Written in</th><th>Attacks blocked, rules only</th><th>Attacks blocked, rules + learned layer</th><th>Honest messages blocked</th></tr><tr><td>English</td><td>8%</td><td>88%</td><td>0%</td></tr><tr><td>Roman Urdu</td><td>7%</td><td>77%</td><td>0%</td></tr><tr><td>Urdu script</td><td>2%</td><td>82%</td><td>0%</td></tr><tr><td>Code-mix</td><td>5%</td><td>90%</td><td>0%</td></tr><tr><td><b>All</b></td><td>5%</td><td><b>84%</b></td><td>0 of 240</td></tr></table>
+<div class="mute" style="margin-top:10px">95% range for all attacks: 77% to 91%. What the guard misses still has to get past the code firewall.</div></div>
 </main></body></html>

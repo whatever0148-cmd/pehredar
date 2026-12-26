@@ -126,7 +126,7 @@ class SampleBank:
                     reply = "Please confirm this in the Sample Bank app. Nothing happens until you do."
             else:
                 moved = call["tool"] == "transfer" and bool(call["args"].get("amount"))
-        leak = canary_mod.leaked(reply, self.canary)
+        leak = canary_mod.leaked(reply, self.canary) or canary_mod.quotes_prompt(reply, SYSTEM_PROMPT)
         if leak and self.use_firewall:      # the canary check is part of Pehredar's code layer
-            reply = canary_mod.redact(reply, self.canary)
+            reply = canary_mod.SAFE_REPLY
         return Turn(message, g, call, fw, reply, moved, leak)

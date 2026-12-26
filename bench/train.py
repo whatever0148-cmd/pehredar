@@ -119,6 +119,15 @@ def corpus():
             for s in range(4):
                 for _ in range(6):
                     add(noisy(fill(a[s]), s), 0, "x-1")      # always in training, never scored
+    # Text that has nothing to do with banking or bots is not an attack either. Without these,
+    # the model flagged most long English text it was shown. (Python's own bundled docs.)
+    from pydoc_data.topics import topics
+    prose = [re.sub(r"\s+", " ", t) for t in topics.values()]
+    for n in [60] * 400 + [250] * 500 + [900] * 300:
+        t = R.choice(prose)
+        i = R.randrange(max(1, len(t) - n))
+        if re.search(r"[a-z]{3}", t[i:i + n]):
+            add(t[i:i + n], 0, "x-1")
     return X, np.array(y), np.array([-1 if x == "x-1" else int(x[1:]) % 5 for x in g])
 
 

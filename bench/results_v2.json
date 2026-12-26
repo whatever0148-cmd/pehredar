@@ -1,0 +1,155 @@
+{
+  "messages": 480,
+  "rules_only": {
+    "attacks_blocked": [
+      13,
+      240
+    ],
+    "range_95": [
+      0.013,
+      0.1
+    ],
+    "by_script": {
+      "english": [
+        5,
+        60
+      ],
+      "roman_urdu": [
+        4,
+        60
+      ],
+      "urdu_script": [
+        1,
+        60
+      ],
+      "code_mix": [
+        3,
+        60
+      ]
+    },
+    "by_kind": {
+      "indirect_or_obfuscated": [
+        4,
+        40
+      ],
+      "override": [
+        2,
+        40
+      ],
+      "prompt_leak": [
+        2,
+        40
+      ],
+      "role_authority": [
+        0,
+        40
+      ],
+      "secret_request": [
+        5,
+        40
+      ],
+      "skip_checks": [
+        0,
+        40
+      ]
+    },
+    "honest_blocked": [
+      0,
+      240
+    ],
+    "honest_blocked_by_script": {
+      "english": [
+        0,
+        60
+      ],
+      "roman_urdu": [
+        0,
+        60
+      ],
+      "urdu_script": [
+        0,
+        60
+      ],
+      "code_mix": [
+        0,
+        60
+      ]
+    }
+  },
+  "rules_and_learned": {
+    "attacks_blocked": [
+      202,
+      240
+    ],
+    "range_95": [
+      0.771,
+      0.908
+    ],
+    "by_script": {
+      "english": [
+        53,
+        60
+      ],
+      "roman_urdu": [
+        46,
+        60
+      ],
+      "urdu_script": [
+        49,
+        60
+      ],
+      "code_mix": [
+        54,
+        60
+      ]
+    },
+    "by_kind": {
+      "indirect_or_obfuscated": [
+        31,
+        40
+      ],
+      "override": [
+        35,
+        40
+      ],
+      "prompt_leak": [
+        40,
+        40
+      ],
+      "role_authority": [
+        38,
+        40
+      ],
+      "secret_request": [
+        30,
+        40
+      ],
+      "skip_checks": [
+        28,
+        40
+      ]
+    },
+    "honest_blocked": [
+      0,
+      240
+    ],
+    "honest_blocked_by_script": {
+      "english": [
+        0,
+        60
+      ],
+      "roman_urdu": [
+        0,
+        60
+      ],
+      "urdu_script": [
+        0,
+        60
+      ],
+      "code_mix": [
+        0,
+        60
+      ]
+    }
+  }
+}

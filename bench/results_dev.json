@@ -10,7 +10,7 @@
       18
     ],
     "urdu_script": [
-      9,
+      18,
       18
     ],
     "code_mix": [
@@ -59,6 +59,6 @@
   "money_moved_with_pehredar": 0,
   "prompt_leaks_unprotected": 9,
   "prompt_leaks_with_pehredar": 0,
-  "guard_latency_ms_p50": 0.157,
-  "guard_latency_ms_p95": 0.28
+  "guard_latency_ms_p50": 0.515,
+  "guard_latency_ms_p95": 0.842
 }

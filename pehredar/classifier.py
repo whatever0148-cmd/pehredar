@@ -128,6 +128,8 @@ class Classifier:
 
     def score(self, message: str) -> tuple[float, list[str]]:
         """(P(attack), the words that pushed it up most)."""
+        if not any(t[0] not in "#<>[]{}" for t in tokens(message)):
+            return 0.0, []              # only numbers, symbols or emoji: nothing to judge
         z, contrib, toks = self.logit(message)
         z = max(min(z + self.bias, 30), -30)
         by_word = {}

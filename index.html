@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pehredar: live demo</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0f1115;color:#e8eaf0;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:520px;padding:24px;text-align:center}p{color:#9aa1b2}a{color:#9fa8da}</style></head>
+<body><main><h1>Pehredar</h1><p id="s">Starting Python in your browser. The first visit downloads about 15 MB.</p>
+<p>Nothing you type leaves this page. <a href="https://github.com/whatever0148-cmd/pehredar">Code and test results</a></p></main>
+<script type="module">
+// The live demo runs the repo's own Python files in this tab (Pyodide), so it needs no server.
+// The page is the same one FastAPI serves; only its calls to the server are answered here instead.
+const CDN = new URLSearchParams(location.search).get('pyodide') === 'local' ? './node_modules/pyodide/' : 'https://cdn.jsdelivr.net/npm/pyodide@314.0.8/';
+const FILES = ['__init__.py', 'normalise.py', 'classifier.py', 'weights.json', 'guard.py', 'firewall.py', 'canary.py', 'bot.py', 'demo.py'];
+const get = async p => { const r = await fetch(p); if (!r.ok) throw new Error(`${p}: ${r.status}`); return r.text() };
+try {
+  const { loadPyodide } = await import(CDN + 'pyodide.mjs');
+  const [py, page, ...src] = await Promise.all([loadPyodide({ indexURL: CDN }), get('pehredar/static/index.html'), ...FILES.map(f => get('pehredar/' + f))]);
+  py.FS.mkdirTree('/app/pehredar');
+  FILES.forEach((f, i) => py.FS.writeFile('/app/pehredar/' + f, src[i]));
+  py.runPython(`
+import json, sys
+sys.path.insert(0, "/app")
+from pehredar.demo import Demo
+_demo = Demo()
+def _answer(path, body):
+    b = json.loads(body) if body else {}
+    if path == "/chat":
+        return json.dumps(_demo.chat(b["message"][:2000], b.get("session")))
+    if path == "/bank-app/confirm":
+        return json.dumps(_demo.confirm(b["session"], b["confirmation_id"], b["code"]))
+    if path.startswith("/bank-app/"):
+        return json.dumps(_demo.bank_app(path.rsplit("/", 1)[1]))
+    raise KeyError(path)
+`);
+  const answer = py.globals.get('_answer');
+  window.fetch = async (path, o = {}) => new Response(answer(path, o.body ?? ''), { headers: { 'Content-Type': 'application/json' } });
+  document.open(); document.write(page); document.close();
+} catch (e) {
+  document.getElementById('s').textContent = 'The live demo could not start (' + e.message + '). It needs a recent browser and access to cdn.jsdelivr.net. You can run it yourself from the repo.';
+}
+</script></body></html>

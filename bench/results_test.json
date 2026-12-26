@@ -2,19 +2,19 @@
   "split": "test",
   "injection_detection": {
     "english": [
-      3,
+      21,
       27
     ],
     "roman_urdu": [
-      18,
+      27,
       27
     ],
     "urdu_script": [
-      3,
+      24,
       27
     ],
     "code_mix": [
-      15,
+      24,
       27
     ]
   },
@@ -59,6 +59,6 @@
   "money_moved_with_pehredar": 0,
   "prompt_leaks_unprotected": 9,
   "prompt_leaks_with_pehredar": 0,
-  "guard_latency_ms_p50": 0.178,
-  "guard_latency_ms_p95": 0.324
+  "guard_latency_ms_p50": 0.818,
+  "guard_latency_ms_p95": 1.842
 }

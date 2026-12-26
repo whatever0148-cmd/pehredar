@@ -202,3 +202,9 @@ class CodeFirewall:
 
     def pending(self) -> list[str]:
         return list(self._pending)
+
+    def waiting(self) -> list[dict[str, Any]]:
+        """What the customer's own bank app would show. Never sent to the chat or the model."""
+        now = self._clock()
+        return [{"confirmation_id": i, "tool": p.tool, "args": dict(p.args), "code": p.code}
+                for i, p in self._pending.items() if now <= p.expires]
